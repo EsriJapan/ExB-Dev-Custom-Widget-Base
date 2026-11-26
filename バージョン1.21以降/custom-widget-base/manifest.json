@@ -1,0 +1,8 @@
+{
+  "name": "custom-widget-base",
+  "label": "カスタム ウィジェット",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.x.0",
+  "dependency": ["jimu-arcgis"]
+}
